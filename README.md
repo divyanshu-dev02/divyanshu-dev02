@@ -1,8 +1,11 @@
-# Hi, I'm Divyanshu 👋
-
-**ISE Student | AI & Full Stack Enthusiast | Java & Python Developer**
-
-I build with Java, C, Python, and JavaScript, and I'm learning full-stack development, AI, and data structures & algorithms.
+<div align="center">
+  <h1>Hey there! 👋 I'm Divyanshu</h1>
+  <p><strong>ISE Student · AI & Full Stack Enthusiast · Java & Python Developer</strong></p>
+  <p>Learning, building, and exploring ideas through code.</p>
+  <a href="https://www.linkedin.com/in/divyanshu-45b902356/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:pahwadivyanshu02@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/divyanshu-dev02"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</div>
 
 ## Featured projects
 
@@ -29,15 +32,25 @@ I build with Java, C, Python, and JavaScript, and I'm learning full-stack develo
 - [printcraft-vajra-prints](https://github.com/divyanshu-dev02/printcraft-vajra-prints)
 - [Cybersecurity](https://github.com/divyanshu-dev02/Cybersecurity) · JavaScript
 
-## Skills
+## Tech stack
 
-- **Languages:** Java · C · Python · JavaScript
-- **Web:** HTML · CSS · MySQL · Responsive design
-- **Tools:** Git · GitHub · VS Code
-- **Learning:** React · Node.js · DSA · AI · Data Analytics
+<div align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+</div>
 
-## Connect
+**Also learning:** React · Node.js · Data Structures & Algorithms · AI · Data Analytics
 
-[LinkedIn](https://www.linkedin.com/in/divyanshu-45b902356/) · [Email](mailto:pahwadivyanshu02@gmail.com) · [GitHub](https://github.com/divyanshu-dev02)
+**Tools:** Git · GitHub · VS Code
 
-[![Divyanshu's GitHub stats](https://github-readme-stats.vercel.app/api?username=divyanshu-dev02&show_icons=true&theme=tokyonight)](https://github.com/divyanshu-dev02)
+## GitHub at a glance
+
+<div align="center">
+  <a href="https://github.com/divyanshu-dev02"><img height="165" src="https://github-readme-stats.vercel.app/api?username=divyanshu-dev02&show_icons=true&theme=tokyonight&hide_border=true" alt="Divyanshu's GitHub stats"></a>
+  <a href="https://github.com/divyanshu-dev02"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshu-dev02&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"></a>
+</div>
