@@ -1,76 +1,26 @@
-# Hi there 👋 I'm Divyanshu
+# Hi, I'm Divyanshu 👋
 
-🎓 Information Science and Engineering Student  
-💡 Passionate about AI, Development, and Data Analytics  
-🚀 Currently learning Full Stack Development, DSA, and Artificial Intelligence  
+**ISE Student | AI & Full Stack Enthusiast | Java & Python Developer**
 
----
+I build with Java, C, Python, and JavaScript, and I'm learning full-stack development, AI, and data structures & algorithms.
 
-## 🚀 Tech Stack
+## Featured projects
 
-### 💻 Programming Languages
-- Java
-- C
-- Python
-- JavaScript
+- [RailWatch](https://github.com/divyanshu-dev02/RailWatch) · Java
+- [FinSight — Personal Finance Intelligence](https://github.com/divyanshu-dev02/FinSight-AI-Powered-Personal-Finance-Intelligence-Platform) · Java · ⭐ 1
+- [GyanSetu-AI](https://github.com/divyanshu-dev02/GyanSetu-AI) · TypeScript
+- [printcraft-vajra-prints](https://github.com/divyanshu-dev02/printcraft-vajra-prints)
+- [Cybersecurity](https://github.com/divyanshu-dev02/Cybersecurity) · JavaScript
 
-### 🌐 Web Development
-- HTML5
-- CSS3
-- JavaScript
-- MySQL
-- Responsive Web Design
+## Skills
 
-### ⚙️ Tools & Technologies
-- Git
-- GitHub
-- VS Code
+- **Languages:** Java · C · Python · JavaScript
+- **Web:** HTML · CSS · MySQL · Responsive design
+- **Tools:** Git · GitHub · VS Code
+- **Learning:** React · Node.js · DSA · AI · Data Analytics
 
-### 📚 Currently Learning
-- Data Structures & Algorithms
-- Full Stack Development
-- Artificial Intelligence
-- React.js
-- Node.js
-- Data Analytics
+## Connect
 
----
+[LinkedIn](https://www.linkedin.com/in/divyanshu-45b902356/) · [Email](mailto:pahwadivyanshu02@gmail.com) · [GitHub](https://github.com/divyanshu-dev02)
 
-## 📌 Featured Projects
-
-### 🏦 ATM Simulation System
-A banking simulation project with features like account management, transactions, and balance inquiry.
-
-### 📊 Student Progress Tracker
-A system to monitor and manage student academic performance efficiently.
-
-### 🚦 Railway Congestion Monitoring System
-A smart monitoring system designed to analyze and reduce railway traffic congestion.
-
----
-
-## 🌱 Current Goals
-- Improve problem-solving skills in DSA
-- Build real-world AI projects
-- Learn backend development
-- Contribute to open source
-
----
-
-## 📫 Connect With Me
-
-- LinkedIn: [Divyanshu](https://www.linkedin.com/in/divyanshu-45b902356/)
-- Email: pahwadivyanshu02@gmail.com
-
----
-
-## 📈 GitHub Stats
-
-![Divyanshu's GitHub stats](https://github-readme-stats.vercel.app/api?username=divyanshu-dev02&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshu-dev02&layout=compact&theme=tokyonight)
-
----
-
-## ⚡ Fun Fact
-I enjoy building projects that solve practical real-world problems and continuously exploring new technologies.
+[![Divyanshu's GitHub stats](https://github-readme-stats.vercel.app/api?username=divyanshu-dev02&show_icons=true&theme=tokyonight)](https://github.com/divyanshu-dev02)
