@@ -7,24 +7,35 @@
   <a href="https://github.com/divyanshu-dev02"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </div>
 
-## Featured projects
+## ✨ Featured projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💸 FinSight</h3>
-      <p>A personal finance workspace for importing statements, tracking transactions and budgets, and exploring spending insights.</p>
-      <p><strong>React · TypeScript · Java 21 · Spring Boot · PostgreSQL</strong></p>
-      <p><a href="https://finsight-divyanshu.vercel.app/login">🚀 Try the live demo</a> · <a href="https://github.com/divyanshu-dev02/FinSight-AI-Powered-Personal-Finance-Intelligence-Platform">Source</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚆 RailWatch</h3>
-      <p>A railway dashboard for train status, station boards, journey tracking, and congestion analytics.</p>
-      <p><strong>Java · Spring Boot · React · Vite</strong></p>
-      <p><a href="https://rail-watch-nine.vercel.app/">🚉 Open the live dashboard</a> · <a href="https://github.com/divyanshu-dev02/RailWatch">Source</a></p>
-    </td>
-  </tr>
-</table>
+### 💸 FinSight · Personal finance, with context
+
+A personal finance workspace that turns bank statements into spending charts, budgets, and insights you can trace back to individual transactions.
+
+- **See the full picture:** Review balances and cash flow, then explore spending by date, category, or merchant.
+- **Bring your data:** Preview CSV, Excel, and PDF statement imports, with duplicate checks and category suggestions before saving.
+- **Plan ahead:** Set budgets and savings goals, and track recurring bills and expected income.
+- **Understand your spending:** Compare periods and ask questions about your records with the optional Copilot. AI features require provider configuration and your consent.
+
+**Built with:** React · TypeScript · Vite · Tailwind CSS · Java 21 · Spring Boot · PostgreSQL
+
+🚀 [Try the live demo](https://finsight-divyanshu.vercel.app/login) · [Explore the source](https://github.com/divyanshu-dev02/FinSight-AI-Powered-Personal-Finance-Intelligence-Platform)
+
+---
+
+### 🚆 RailWatch · Railway status and congestion dashboard
+
+A railway dashboard for checking train running status, exploring station boards, and tracking departures from your boarding station.
+
+- **Check trains and stations:** Look up running status, arrivals, and departures; timings and platform details depend on the live data provider.
+- **Follow a journey:** Save a departure, check for updates, and review recorded journey history.
+- **Explore network patterns:** Compare station congestion, review seven-day trends, and export a dashboard snapshot as CSV.
+- **Compare historical footfall:** Explore published 2022–23 figures for seven stations in Southern Railway’s Madurai Division.
+
+**Built with:** React · Vite · Axios · Java · Spring Boot
+
+🚉 [Open the live dashboard](https://rail-watch-nine.vercel.app/) · [Explore the source](https://github.com/divyanshu-dev02/RailWatch)
 
 ### More projects
 
